@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="100%" alt="Kun Jin — AI Researcher | Applied Scientist" src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:121b38,55:235b85,100:7656b9&amp;text=Kun%20Jin&amp;fontSize=54&amp;fontColor=ffffff&amp;fontAlignY=37&amp;desc=AI%20Researcher%20%7C%20Applied%20Scientist&amp;descAlignY=61&amp;descSize=18&amp;descColor=bcf7fc">
+  <img width="100%" alt="Kun Jin — AI Researcher | Microsoft Senior Applied Scientist" src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:121b38,55:235b85,100:7656b9&amp;text=Kun%20Jin&amp;fontSize=54&amp;fontColor=ffffff&amp;fontAlignY=37&amp;desc=AI%20Researcher%20%7C%20Microsoft%20Senior%20Applied%20Scientist&amp;descAlignY=61&amp;descSize=18&amp;descColor=bcf7fc">
   <img width="640" alt="Coding agents · Model-harness co-design · Local LLMs · Agent evaluation" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=19&amp;duration=3200&amp;pause=1300&amp;color=259ABF&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Coding+agents+%C2%B7+Model-harness+co-design;Local+LLMs+%C2%B7+Agent+evaluation">
 </p>
 
-I’m **Kun Jin**, an AI researcher and applied scientist interested in how language models and the software around them work together. One question guides my work: **when a coding agent improves, how much comes from the model and how much from its tools, context, and feedback?**
+I’m **Kun Jin**, an AI researcher and Microsoft Senior Applied Scientist interested in how language models and the software around them work together. One question guides my work: **when a coding agent improves, how much comes from the model and how much from its tools, context, and feedback?**
 
 ## Research interests
 
